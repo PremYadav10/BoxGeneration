@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Box Generator</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Dynamic Box Generator</h1>
+
+    <form id="boxForm">
+      <div class="form-group">
+        <label for="boxCount">Number of Boxes</label>
+        <input
+          type="number"
+          id="boxCount"
+          min="1"
+          placeholder="Enter number of boxes"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="width">Width (px)</label>
+        <input
+          type="number"
+          id="width"
+          placeholder="Enter width"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="height">Height (px)</label>
+        <input
+          type="number"
+          id="height"
+          placeholder="Enter height"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="BgColor">Background Color (Hex)</label>
+        <input
+          type="text"
+          id="BgColor"
+          placeholder="ex. #3498db"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="borderRadius">Border Radius (px)</label>
+        <input
+          type="number"
+          id="borderRadius"
+          min="0"
+          placeholder="Enter border radius"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="boxText">Box Text</label>
+        <input
+          type="text"
+          id="boxText"
+          placeholder="Enter box text"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="textColor">Text Color (Hex)</label>
+        <input
+          type="text"
+          id="textColor"
+          placeholder="ex. #ffffff"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="gap">Gap Between Boxes (px)</label>
+        <input
+          type="number"
+          id="gap"
+          min="0"
+          placeholder="Enter gap"
+          required
+        />
+      </div>
+
+      <button type="submit" id="generateBtn">
+        Generate Boxes
+      </button>
+    </form>
+
+    <div id="outputArea"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
